@@ -1,0 +1,12 @@
+# Build artifacts (uploaded separately to GitHub Releases)
+dist/
+obj/
+bin/
+
+# Local runtime config and temporary files
+OpenViewer.ini
+*.user
+*.suo
+*.tmp
+*.log
+_tmp_test/
